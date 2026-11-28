@@ -523,7 +523,6 @@ class ScrollableVideoManager extends HTMLElement {
             const snapshot = await getDoc(doc(db, 'videos', id));
             return snapshot.exists() ? { id: snapshot.id, ...snapshot.data() } : null;
         } catch (error) {
-            console.error('Could not load the linked video:', error);
             return null;
         }
     }
