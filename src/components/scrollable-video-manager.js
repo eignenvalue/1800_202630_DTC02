@@ -1103,7 +1103,8 @@ class ScrollableVideoManager extends HTMLElement {
      * @returns {void}
      */
     #flushStyles() {
-        // Reading a layout property forces a synchronous style/layout recalculation.
+        // Reading a layout property forces a synchronous style/layout recalculation
+        // for the element and it's children.
         void this.#stack.offsetWidth;
     }
 

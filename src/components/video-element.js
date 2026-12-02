@@ -101,7 +101,7 @@ class VideoElement extends HTMLElement {
         this.innerHTML = `
             <video class="bg-black" loop playsinline preload="auto"
                    style="display: block; width: 100%; height: 100%; object-fit: contain;">
-                <source src="/videos/${this.url}" type="video/webm"/>
+                <source src="/videos/${this.url}" type="video/mp4"/>
                 Video not available.
             </video>
         `;
