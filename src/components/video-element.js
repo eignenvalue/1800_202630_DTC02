@@ -99,7 +99,7 @@ class VideoElement extends HTMLElement {
          * expand to fullscreen)
          */
         this.innerHTML = `
-            <video class="bg-black" loop playsinline preload="auto"
+            <video class="bg-black" loop playsinline preload="auto" loading="eager"
                    style="display: block; width: 100%; height: 100%; object-fit: contain;">
                 <source src="/videos/${this.url}" type="video/mp4"/>
                 Video not available.

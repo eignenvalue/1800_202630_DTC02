@@ -1303,7 +1303,15 @@ class ScrollableVideoManager extends HTMLElement {
      * @returns {void} 
      */
     #playCurrentVideo(_event) {
-        this.#currentVideo?.playVideo();
+        // check if the video is loaded
+        const video = this.#currentVideo.querySelector('video');
+
+        // video.currentTime = 0.1;
+        // console.log(video.currentTime);
+
+        if (video?.readyState === 4) {
+            this.#currentVideo?.playVideo();
+        }
     }
 
     /**
